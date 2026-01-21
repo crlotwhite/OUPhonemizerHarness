@@ -11,9 +11,21 @@
 
   <ItemGroup>
     <PackageReference Include="coverlet.collector" Version="6.0.0" />
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />      
     <PackageReference Include="xunit" Version="2.5.3" />
-    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />    
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="OpenUtau.Core">
+      <HintPath>..\libs\OpenUtau.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenUtau.Plugin.Builtin">
+      <HintPath>..\libs\OpenUtau.Plugin.Builtin.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenUtau">
+      <HintPath>..\libs\OpenUtau.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup>
@@ -21,7 +33,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Phonemizer\Phonemizer.csproj" />
+    <ProjectReference Include="..\Phonemizer\Phonemizer.csproj">
+      <Aliases>Harness</Aliases>
+    </ProjectReference>
   </ItemGroup>
 
 </Project>
