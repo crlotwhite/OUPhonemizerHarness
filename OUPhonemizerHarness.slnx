@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Phonemizer/Phonemizer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Phonemizer.Tests/Phonemizer.Tests.csproj" />
+  </Folder>
+</Solution>
