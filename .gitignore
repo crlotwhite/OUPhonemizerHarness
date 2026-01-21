@@ -15,4 +15,6 @@ TestResults/
 **/packages/*
 !**/packages/build/
 
-libs/
+*.dll
+*.dylib
+*.so
