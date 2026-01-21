@@ -1,6 +1,6 @@
 namespace Phonemizer.Tests;
 
-public class UnitTest1
+public class PhonemizerTest
 {
     [Fact]
     public void Test1()
