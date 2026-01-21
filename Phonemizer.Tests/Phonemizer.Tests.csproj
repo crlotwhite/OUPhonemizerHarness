@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Phonemizer\Phonemizer.csproj" />
+    <ProjectReference Include="..\Phonemizer\Phonemizer.csproj" />
   </ItemGroup>
 
 </Project>
